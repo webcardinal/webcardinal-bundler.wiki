@@ -1,4 +1,4 @@
-#### In WebStorm
+### WebStorm
 
 1. Go to
 ```
@@ -11,7 +11,7 @@ Settings > Languages & Frameworks > JavaScript > Prettier
 
 3. Format code via `CTRL` + `ALT` + `L` 
 
-#### In VSCode
+### VSCode
 1. Launch VS Code Quick Open (press `CTRL` + `P`) and type:
 ```
 ext install esbenp.prettier-vscode
