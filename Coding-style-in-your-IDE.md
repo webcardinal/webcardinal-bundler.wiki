@@ -1,5 +1,3 @@
-### How to use prettier from @webcardinal/core in WebCardinal
-
 #### In WebStorm
 
 1. Go to
